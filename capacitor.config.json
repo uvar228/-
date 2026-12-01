@@ -1,0 +1,6 @@
+{
+  "appId": "com.projectk96w.app",
+  "appName": "Project K96W",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
